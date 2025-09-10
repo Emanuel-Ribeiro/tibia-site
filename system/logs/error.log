@@ -1,0 +1,17 @@
+[Mon, 14 Oct 2019 19:39:02 -0500] [createaccount.php] An error occorred while sending email: Could not instantiate mail function.. Error: Array
+(
+    [type] => 2
+    [message] => mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+    [file] => C:\Users\Casa\Desktop\Tibia\Xampp\htdocs\system\libs\phpmailer\class.phpmailer.php
+    [line] => 702
+)
+
+[Fri, 08 Nov 2019 22:22:29 -0600] [createaccount.php] An error occorred while sending email: Could not instantiate mail function.. Error: Array
+(
+    [type] => 2
+    [message] => mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set()
+    [file] => C:\Users\Casa\Desktop\Tibia\Xampp\htdocs\system\libs\phpmailer\class.phpmailer.php
+    [line] => 702
+)
+
+[Mon, 03 Feb 2020 10:04:47 -0600] [load_config_file] Fatal error: Cannot load config.lua (C:/Users/Casa/Desktop/OTServBR/config.lua). Error: 
